@@ -12,6 +12,13 @@
 1. Finish.
 1. After the environment is created, you can view the home page at this point by clicking the URL in application environment page. e.g.: Elastic Beanstalk -> motive -> Motive-env
 
-1. Now we need to configure MongoDB in EC2 instance. In AWS, go to EC2 -> Network & Security
-   1. Create new `Key Pair`
+Now we need to configure MongoDB in EC2 instance: 
+1. First we need to SSH to EC2 instance of Elastic Beanstalk. In AWS, go to EC2 -> Network & Security
    1. EC2 -> Network & Security -> Security Groups -> Select Environment's security group -> Edit inbound rules -> add custom TCP with port 22 
+   1. Create new `Key Pair`. This wil download `.pem` file.
+1. Go back to Elastic Beanstalk and select environment. Click Configuration -> Instances. Add existing key pair that has just been created.
+
+SSH to EC2 to configure MongoDB:
+1. Open PuTTyGen
+2. Load public key pair (.pem file)
+3. Save private key with extension .ppk.
