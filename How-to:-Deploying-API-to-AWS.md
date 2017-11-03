@@ -14,4 +14,4 @@
 
 1. Now we need to configure MongoDB in EC2 instance. In AWS, go to EC2 -> Network & Security
    1. Create new `Key Pair`
-   1. EC2 -> Network & Security -> edit security group -> add TCP 22 port
+   1. EC2 -> Network & Security -> Security Groups -> Select Environment's security group -> Edit inbound rules -> add custom TCP with port 22 
