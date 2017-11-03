@@ -28,3 +28,21 @@ SSH to EC2 instance:
 2. Go to EC2 instance and copy IPv4 Public IP address.
 3. Connect to IP address. Before connecting, select Connection -> SSH-> Auth from left panel and import .ppk file. 
 4. user name is `ec2-user`.
+
+Install MongoDB to EC2. EC2 have Amazon Linux AMI running on it.
+1. Add MongoDB repo:
+   Create /etc/yum.repos.d/mongodb-org-3.0.repo file with `nano /etc/yum.repos.d/mongodb-org-3.0.repo`
+2. Paste the following and save:
+
+```$xslt
+[mongodb-org-3.0]
+name=MongoDB Repository
+baseurl=https://repo.mongodb.org/yum/amazon/2013.03/mongodb-org/3.0/x86_64/
+gpgcheck=0
+enabled=1
+```
+3. Install MongoDB with command `sudo yum install -y mongodb-org`
+4. Start MongoDB with `sudo service mongod start`
+5. Check status with `sudo service mongod status`
+
+Now you can request API with all endpoints.
