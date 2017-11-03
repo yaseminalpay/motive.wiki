@@ -27,4 +27,4 @@ SSH to EC2 instance:
 1. Open PuTTy
 2. Go to EC2 instance and copy IPv4 Public IP address.
 3. Connect to IP address. Before connecting, select Connection -> SSH-> Auth from left panel and import .ppk file. 
-4. user name is ec2-user.
+4. user name is `ec2-user`.
