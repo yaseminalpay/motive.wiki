@@ -1,5 +1,3 @@
------------------DRAFT--------------
-
 ### Prerequisite:
 * PuTTy and PuTTyGen is installed (Windows)
 
