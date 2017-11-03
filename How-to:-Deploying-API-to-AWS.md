@@ -18,7 +18,13 @@ Now we need to configure MongoDB in EC2 instance:
    1. Create new `Key Pair`. This wil download `.pem` file.
 1. Go back to Elastic Beanstalk and select environment. Click Configuration -> Instances. Add existing key pair that has just been created.
 
-SSH to EC2 to configure MongoDB:
+Save private key to local:
 1. Open PuTTyGen
 2. Load public key pair (.pem file)
 3. Save private key with extension .ppk.
+
+SSH to EC2 instance:
+1. Open PuTTy
+2. Go to EC2 instance and copy IPv4 Public IP address.
+3. Connect to IP address. Before connecting, select Connection -> SSH-> Auth from left panel and import .ppk file. 
+4. user name is ec2-user.
